@@ -1,5 +1,7 @@
 # 01 – Intro: Teppichstart in Ketsch (cinematisch)
 
+Im Schnitt nach dem Hook `00b-hook-katermorgen.md` (Galerie → Zurückspulen → „Tag 1 – Ketsch“). Hier ist der Bassist noch dabei.
+
 Tool: Higgsfield Cinema Studio / Seedance 2.5 · Länge 15 s · 4 Shots · 16:9 (für Instagram auf 9:16 umstellen)
 
 Referenzen in dieser Reihenfolge hochladen:
