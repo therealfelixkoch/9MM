@@ -11,21 +11,21 @@ Wenn deine Ganzkörper-, Medium- und Gesichter-Sheets schon fertig sind: weiterv
 
 | Name | Was | Wo gebraucht |
 |---|---|---|
-| @Dougie | Gesang + Gitarre | überall |
-| @Tobi | Gitarre, Standard | Tag 1, Performance |
-| @TobiHenna | Tobi mit Henna „Mama“ | Gegenwart |
-| @Markus | Drums, Standard | Tag 1, Performance |
-| @MarkusBellydance | Markus im Bauchtanzkostüm | Gegenwart |
-| @Johnny | Bass, Standard | Tag 1, Performance, Outro |
-| @JohnnyParty | Johnny im Seidenmantel | Refrain 3 |
-| @Guenther | das Kamel, mit Johnnys lila Bandana + Schweißbändern | fast überall |
+| @char_Dougie | Gesang + Gitarre | überall |
+| @char_Tobi | Gitarre, Standard | Tag 1, Performance |
+| @char_TobiHenna | Tobi mit Henna „Mama“ | Gegenwart |
+| @char_Markus | Drums, Standard | Tag 1, Performance |
+| @char_MarkusBellydance | Markus im Bauchtanzkostüm | Gegenwart |
+| @char_Johnny | Bass, Standard | Tag 1, Performance, Outro |
+| @char_JohnnyParty | Johnny im Seidenmantel | Refrain 3 |
+| @char_Guenther | das Kamel, mit Johnnys lila Bandana + Schweißbändern | fast überall |
 | @OldMan | der Alte mit zwei Zähnen (Esel, Sebsi, goldene Kalaschnikow) | viele Szenen |
 | @Neighbor, @CamelDealer, @TeaHost | Nebenfiguren | je eine Szene |
 | @DesertStage, @Medina, @OldBar, @RoofTerrace, @HotelPool, @FrontYardKetsch, @Rehearsal | Locations | siehe E |
 
 ## A. Charaktersheet (Vorlage für alle vier Musiker)
 
-Foto der Person anhängen, die eckige Klammer ersetzen. Speichern als `@Dougie`, `@Tobi`, `@Johnny`, `@Markus`.
+Foto der Person anhängen, die eckige Klammer ersetzen. Speichern als `@char_Dougie`, `@char_Tobi`, `@char_Johnny`, `@char_Markus`.
 
 Dein Workflow mit drei Einzelbildern (Gesicht nah, Front ohne Gesicht, Rückansicht) passt genauso. Die Vorlage unten macht alle drei auf einem Bild; für Einzelbilder einfach nur die jeweilige Ansicht anfordern.
 
@@ -49,17 +49,17 @@ Hinweis Markus: Auf dem Sheet trägt er das Shirt einer anderen Band. Fremde Log
 
 Das fertige Sheet anhängen. Gesicht, Körper, Hintergrund und Layout bleiben gleich, nur das Genannte ändert sich.
 
-**@TobiHenna**
+**@char_TobiHenna**
 ```text
 Edit the attached character sheet. Keep the face, hair, body proportions, outfit, grey background and three-view layout exactly the same. Change only this: across his bare chest, between the open vest panels, a fresh dark-brown henna drawing of ornate swirls and leaves with the word "Mama" in large curly letters in the center. The henna also shows on the back view across the shoulder blades as a matching swirl pattern. Add light sand dust on the leather trousers with the buckles.
 ```
 
-**@MarkusBellydance**
+**@char_MarkusBellydance**
 ```text
 Edit the attached character sheet. Keep the face, hair, body proportions, grey background and three-view layout exactly the same. Change only the outfit: over his black tank top he now wears a turquoise belly-dance costume, a sequined bra top stretched over the shirt, a low-slung hip scarf with rows of small gold coins, and a long sheer turquoise skirt over his ripped jeans. His own boots and tattoo sleeves stay visible. The costume is slightly too small and sits crooked. He stands straight and serious, like in a passport photo.
 ```
 
-**@JohnnyParty**
+**@char_JohnnyParty**
 ```text
 Edit the attached character sheet. Keep the face, hair, chin beard, purple bandana, purple wristbands, body proportions, grey background and three-view layout exactly the same. Change only the outfit: a loose wine-red silk dressing gown with gold embroidery, worn open over his black shirt and skull pendant, soft leather babouche slippers in yellow, a garland of white jasmine flowers around his neck. He looks relaxed and pleased.
 ```
@@ -68,7 +68,7 @@ Edit the attached character sheet. Keep the face, hair, chin beard, purple banda
 
 Zuerst das Standard-Sheet, dann die Variante mit Johnnys Sachen (die braucht man in fast jeder Gegenwart-Szene).
 
-**@Guenther (Basis)**
+**@char_Guenther (Basis)**
 ```text
 Animal reference sheet of one adult dromedary camel, 16:9, plain neutral mid-grey studio background, soft even front light, photorealistic.
 Three views side by side: left, full-body side view facing left; center, full-body front view; right, close-up of the head in three-quarter view.
@@ -76,7 +76,7 @@ Distinctive features, identical in all views: sandy light-brown coat, slightly d
 He stands calm, chewing, with a bored half-lidded look. Same proportions in every view. Clean picture without text.
 ```
 
-**@Guenther mit Johnnys Sachen (Variante)**
+**@char_Guenther mit Johnnys Sachen (Variante)**
 ```text
 Edit the attached camel sheet. Keep the camel, coat, bridle, bells, ear tag, grey background and layout exactly the same. Add only this: a purple bandana with a small white pattern tied on top of his head between the ears like a biker, and a purple terry-cloth wristband around each front leg just above the knee.
 ```

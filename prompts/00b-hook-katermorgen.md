@@ -4,10 +4,10 @@ Tool: Seedance 2.5 · Länge 15 s generieren, im Song 0:00 bis 0:12 (ruhiges Int
 Kommt im Schnitt **vor** Clip 01. Auf 0:12, wenn die Band einsetzt: Galerie öffnen, Zurückspulen, Texttafel „Tag 1 – Ketsch“. Sticker „Alles KI. Alles gelogen. Außer dem Kater.“ kommt im Schnitt drauf, nicht ins Bild generieren.
 
 Referenzen in dieser Reihenfolge hochladen:
-- @image1 = Sheet Dougie (`@Dougie`)
-- @image2 = Sheet Tobi mit Henna (`@TobiHenna`)
-- @image3 = Sheet Markus im Bauchtanzkostüm (`@MarkusBellydance`)
-- @image4 = Sheet Kamel mit Johnnys Sachen (`@Guenther`)
+- @image1 = Sheet Dougie (`@char_Dougie`)
+- @image2 = Sheet Tobi mit Henna (`@char_TobiHenna`)
+- @image3 = Sheet Markus im Bauchtanzkostüm (`@char_MarkusBellydance`)
+- @image4 = Sheet Kamel mit Johnnys Sachen (`@char_Guenther`)
 - @image5 = Location `@DesertStage`
 
 ## Startframe (Nano Banana Pro, 9:16)
