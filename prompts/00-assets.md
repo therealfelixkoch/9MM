@@ -18,6 +18,8 @@ Wenn deine Ganzkörper-, Medium- und Gesichter-Sheets schon fertig sind: weiterv
 | @char_Johnny | Bass, Standard | Tag 1, Performance, Outro |
 | @char_JohnnyParty | Johnny im Seidenmantel | Refrain 3 |
 | @char_Guenther | das Kamel, mit Johnnys lila Bandana + Schweißbändern | fast überall |
+| @char_Teppich | der fliegende Teppich (Requisite) | Ketsch-Start, Flug, Heimflug |
+| @loc_Marrakesch | Marrakesch im Sonnenuntergang von oben | Ende Teppichflug |
 | @OldMan | der Alte mit zwei Zähnen (Esel, Sebsi, goldene Kalaschnikow) | viele Szenen |
 | @Neighbor, @CamelDealer, @TeaHost | Nebenfiguren | je eine Szene |
 | @DesertStage, @Medina, @OldBar, @RoofTerrace, @HotelPool, @FrontYardKetsch, @Rehearsal | Locations | siehe E |
