@@ -23,10 +23,17 @@ Referenzen in dieser Reihenfolge:
 - @Markus = Sheet Markus (im Bauchtanzkostüm)
 - @Guenther = Sheet Kamel Günther (mit Johnnys Sachen)
 
-### Startframe (Nano Banana Pro, 16:9)
+### Startframe (Bild-Modus Cinema Studio oder Nano Banana Pro, 16:9)
+
+Charaktere per @ einbinden, damit Outfits schon im ersten Bild stimmen. Im Video danach trotzdem wieder per @ einbinden (ab Shot 2 braucht es die Sheets für die Nahaufnahmen).
 
 ```text
-Cinematic 16:9 film still, anamorphic widescreen, photorealistic. Dawn in a flat stone desert near Marrakech. Extreme wide shot from low height: in the center, a makeshift pallet stage with a wall of twelve stacked black guitar amplifiers, two tipped over, a thin column of grey smoke rising from one. Scattered in the sand: empty beer cans, a toppled drum kit, cables, a half-buried Persian carpet. Small figures: a man asleep sitting against an amplifier in a turquoise belly-dance costume, a man lying face-down in the sand, a heavy-set man lying on his back. On camera right, a single camel stands still in silhouette. Low sun rising behind the stage, long shadows toward the camera, dust haze, warm amber light, soft oval bokeh.
+Cinematic 16:9 film still, anamorphic widescreen, photorealistic. Dawn in a flat stone desert near Marrakech. Extreme wide shot from low height: in the center, a makeshift pallet stage with a wall of twelve stacked black guitar amplifiers, two tipped over, a thin column of grey smoke rising from one. Scattered in the sand: empty beer cans, a toppled drum kit, cables, a half-buried Persian carpet, a dark bass guitar half-buried with its neck pointing up.
+Camera left of the stage: @Markus asleep sitting upright against a tipped amplifier, wearing a turquoise belly-dance costume with gold coins over his black tank top.
+Two meters right of the stage: @Tobi lying face-down in the sand, open leather vest, leather trousers with rows of buckles.
+Foreground right: @Dougie lying on his back, arms spread, sand in his beard.
+Far right: @Guenther the camel standing still, red tassel bridle, a purple bandana tied on top of its head, purple wristbands on both front legs.
+Each character 100% matches their reference. Low sun rising behind the stage, long shadows toward the camera, dust haze, warm amber light, soft oval bokeh.
 ```
 
 ### Video (Cinema Studio / Seedance 2.5)
@@ -102,7 +109,7 @@ Referenzen in dieser Reihenfolge:
 - @Dougie = Sheet Dougie
 - @Markus = Sheet Markus
 
-### Startframe (Nano Banana Pro, 16:9)
+### Startframe (Nano Banana Pro, 16:9) – ohne Charaktere, nur das Ortsschild (optional, kann weg)
 
 ```text
 Cinematic 16:9 film still, anamorphic widescreen, photorealistic. Grey drizzly morning in a small German town. A yellow German town-entrance sign with black letters reading "Ketsch" stands at the roadside and fills the right half of the frame; wet asphalt runs along the left half; drizzle streaks visible against a dark hedge behind the sign. Flat overcast light, desaturated grey-green colors, raindrops running down the sign.
