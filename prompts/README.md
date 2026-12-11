@@ -10,3 +10,4 @@ Handlung und Clipliste: `skript/drehbuch.md` (v2 „Wo ist Johnny?“).
 | `00b-hook-katermorgen.md` | Hook: Morgen danach in der Wüste, Johnny fehlt | Entwurf |
 | `00c-intro-testprompts.md` | Intro-Test in Cinema Studio, 16:9, 2× 5 Shots à 15 s | Entwurf |
 | `01-intro-ketsch-teppichstart.md` | Teppichstart in Ketsch (Cinema Studio, 15 s, 4 Shots) | Entwurf |
+| `02-strophe1-medina-test.md` | Strophe 1: Medina-Suche, Vermisst-Zettel, Affe klaut Flying V (Cinema Studio, 15 s, 5 Shots) | Test |
