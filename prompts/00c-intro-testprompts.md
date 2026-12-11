@@ -9,6 +9,8 @@ Credits sparen:
 - Video: **niedrigste Auflösung**, **1 Variante**, 15 s.
 - Scheitert ein einzelner Shot, nur diesen Shot im Prompt ändern.
 
+**Einstellungen in Cinema Studio 4.0:** Charaktere einmal über @ als Element anlegen (Namen exakt `Dougie`, `Tobi`, `Johnny`, `Markus`, `Guenther`), dann im Prompt per @ einfügen. Film-Setup, Kamera, Farbpalette, Beleuchtung auf **Auto** lassen (steht alles im Prompt). Zum Testen: 720p, 15 s, Anzahl 1, Ton aus.
+
 Wenn die Varianten-Sheets (Tobi mit Henna, Markus im Bauchtanzkostüm, Kamel mit Johnnys Sachen) noch fehlen: die normalen Sheets anhängen, der Text beschreibt die Änderungen mit.
 
 ---
@@ -16,10 +18,10 @@ Wenn die Varianten-Sheets (Tobi mit Henna, Markus im Bauchtanzkostüm, Kamel mit
 ## Test A – Wüste, der Morgen danach
 
 Referenzen in dieser Reihenfolge:
-- @image1 = Sheet Dougie
-- @image2 = Sheet Tobi (mit Henna)
-- @image3 = Sheet Markus (im Bauchtanzkostüm)
-- @image4 = Sheet Kamel Günther (mit Johnnys Sachen)
+- @Dougie = Sheet Dougie
+- @Tobi = Sheet Tobi (mit Henna)
+- @Markus = Sheet Markus (im Bauchtanzkostüm)
+- @Guenther = Sheet Kamel Günther (mit Johnnys Sachen)
 
 ### Startframe (Nano Banana Pro, 16:9)
 
@@ -34,10 +36,10 @@ SCENE CONTEXT
 Dawn after a wild night in the stone desert near Marrakech. Three hungover rock musicians wake up scattered around a smoking open-air stage. A camel licks the singer awake. He finds the drummer in a belly-dance costume, the guitarist with a henna tattoo, and the camel wearing the purple bandana and purple wristbands of their missing bassist. The bassist's bass guitar lies half-buried in the sand. He is gone.
 
 ACTIVE REFERENCES
-@image1: the singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, open leather vest over a tattooed chest, sand in his beard. 100% matches the reference.
-@image2: the guitarist, slim, long dark-brown curly hair, open black leather vest over a bare chest with a fresh dark-brown henna drawing of swirls and the word "Mama", black leather trousers with rows of buckles. 100% matches the reference.
-@image3: the drummer, slim, short dark hair, reddish-brown beard, tattoo sleeves, wears a turquoise belly-dance costume with rows of small gold coins over his black tank top. 100% matches the reference.
-@image4: the camel, sandy coat, red tassel bridle with three brass bells, a purple bandana tied on top of its head, a purple wristband around each front leg. 100% matches the reference.
+@Dougie: the singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, open leather vest over a tattooed chest, sand in his beard. 100% matches the reference.
+@Tobi: the guitarist, slim, long dark-brown curly hair, open black leather vest over a bare chest with a fresh dark-brown henna drawing of swirls and the word "Mama", black leather trousers with rows of buckles. 100% matches the reference.
+@Markus: the drummer, slim, short dark hair, reddish-brown beard, tattoo sleeves, wears a turquoise belly-dance costume with rows of small gold coins over his black tank top. 100% matches the reference.
+@Guenther: the camel, sandy coat, red tassel bridle with three brass bells, a purple bandana tied on top of its head, a purple wristband around each front leg. 100% matches the reference.
 
 LOCATION MAP
 Center: a pallet stage with a wall of stacked black amplifiers, two tipped over, thin smoke rising from one. Camera left of the stage: the drummer asleep sitting against a tipped amplifier. Foreground right: the singer lying on his back. Two meters right of the stage: the guitarist face-down. Far right: the camel. In the sand between singer and camel: a dark bass guitar half-buried, neck pointing up. Background: flat stone desert, faint Atlas mountains. The low sun rises behind the stage.
@@ -57,13 +59,13 @@ Cinematic camera with wide tonal latitude and soft highlight roll-off. Operator 
 ACTION
 0.0s to 3.0s — Slow push-in at 2 km/h, 1.5 m above the sand, on the smoking stage and the scattered figures. A light gust drags sand across the foreground.
 3.0s HARD CUT
-3.0s to 6.0s — Locked-off close-up from above on @image1 lying on his back. The camel's wide wet tongue enters from the right and licks slowly up his cheek from jaw to temple. His eyes open; only his eyes slide right.
+3.0s to 6.0s — Locked-off close-up from above on @Dougie lying on his back. The camel's wide wet tongue enters from the right and licks slowly up his cheek from jaw to temple. His eyes open; only his eyes slide right.
 6.0s HARD CUT
-6.0s to 9.0s — Lateral track left to right at 3 km/h at seated eye height: @image3 asleep upright against the tipped amplifier, the gold coins on his hip scarf rising and falling with each breath; then @image2 slowly rolls from his stomach onto his back and looks down at "Mama" in henna across his chest without expression.
+6.0s to 9.0s — Lateral track left to right at 3 km/h at seated eye height: @Markus asleep upright against the tipped amplifier, the gold coins on his hip scarf rising and falling with each breath; then @Tobi slowly rolls from his stomach onto his back and looks down at "Mama" in henna across his chest without expression.
 9.0s HARD CUT
-9.0s to 12.0s — Low angle from the sand, 30 cm high: @image1 sits up slowly, sand falling off his vest, and looks up at @image4. The camel stands two meters away, chewing on the loose end of the purple bandana on its head; the purple wristbands sit on its front legs. In the foreground the half-buried bass guitar fills the left edge of frame.
+9.0s to 12.0s — Low angle from the sand, 30 cm high: @Dougie sits up slowly, sand falling off his vest, and looks up at @Guenther. The camel stands two meters away, chewing on the loose end of the purple bandana on its head; the purple wristbands sit on its front legs. In the foreground the half-buried bass guitar fills the left edge of frame.
 12.0s HARD CUT
-12.0s to 15.0s — Medium close-up on @image1. He raises one hand and counts toward the camera with his fingers: one, two, three. His hand stays at three. His eyes drop slowly to the half-buried bass guitar beside him.
+12.0s to 15.0s — Medium close-up on @Dougie. He raises one hand and counts toward the camera with his fingers: one, two, three. His hand stays at three. His eyes drop slowly to the half-buried bass guitar beside him.
 
 PERFORMANCE
 Total deadpan from everyone, as if this is a normal Tuesday. Slack faces, slow blinks, dry lips, reddened eyes with morning crust, sunburn on noses, sand grains in beards and hair. The camel chews with a bored half-lidded gaze and blinks once in shot 4.
@@ -95,10 +97,10 @@ Exactly three musicians in the scene: singer, guitarist, drummer; each identical
 ## Test B – Ketsch, Teppichstart
 
 Referenzen in dieser Reihenfolge:
-- @image1 = Sheet Tobi
-- @image2 = Sheet Johnny
-- @image3 = Sheet Dougie
-- @image4 = Sheet Markus
+- @Tobi = Sheet Tobi
+- @Johnny = Sheet Johnny
+- @Dougie = Sheet Dougie
+- @Markus = Sheet Markus
 
 ### Startframe (Nano Banana Pro, 16:9)
 
@@ -113,10 +115,10 @@ SCENE CONTEXT
 Grey drizzly morning in Ketsch, a small German town. Four rock musicians unroll a Persian carpet on the wet front lawn of a terraced house, sit down on it with their instruments, and the carpet lifts off into the sky while the elderly neighbor watches over the hedge holding a garden hose.
 
 ACTIVE REFERENCES
-@image1: Tobi, guitarist, slim, long dark-brown curly hair, black bandana, open black leather vest over a bare chest, black leather trousers with rows of buckles, carries a silver Flying V guitar. 100% matches the reference.
-@image2: Johnny, bassist, long straight dirty-blond hair, long chin beard, purple bandana, black leather vest with a white skull patch on the left chest over a black shirt, purple wristbands, carries a dark bass guitar. 100% matches the reference.
-@image3: Dougie, singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, open leather vest over a tattooed chest, holds a microphone with a coiled cable. 100% matches the reference.
-@image4: Markus, drummer, slim, short dark hair, reddish-brown beard, black bandana, black sleeveless tank top, tattoo sleeves, ripped grey jeans, carries a snare drum and sticks. 100% matches the reference.
+@Tobi: Tobi, guitarist, slim, long dark-brown curly hair, black bandana, open black leather vest over a bare chest, black leather trousers with rows of buckles, carries a silver Flying V guitar. 100% matches the reference.
+@Johnny: Johnny, bassist, long straight dirty-blond hair, long chin beard, purple bandana, black leather vest with a white skull patch on the left chest over a black shirt, purple wristbands, carries a dark bass guitar. 100% matches the reference.
+@Dougie: Dougie, singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, open leather vest over a tattooed chest, holds a microphone with a coiled cable. 100% matches the reference.
+@Markus: Markus, drummer, slim, short dark hair, reddish-brown beard, black bandana, black sleeveless tank top, tattoo sleeves, ripped grey jeans, carries a snare drum and sticks. 100% matches the reference.
 
 LOCATION MAP
 Foreground: wet lawn with shallow puddles and a weathered garden gnome. Midground: front garden of a beige terraced house with closed white roller shutters; the carpet lies in the center of the lawn. Background camera left: a waist-high privet hedge; behind it stands the neighbor, an old man around 70 with a grey comb-over, in a faded brown bathrobe and checked slippers, holding a dripping green garden hose. Background: a row of identical terraced houses under a flat grey sky. Light falls evenly from the overcast sky.
@@ -136,9 +138,9 @@ Cinematic camera with wide tonal latitude and soft highlight roll-off. Operator 
 ACTION
 0.0s to 2.5s — Static at 1.5 m height on the sign "Ketsch". A small grey hatchback passes left to right at 30 km/h, spray lifting off its tyres.
 2.5s HARD CUT
-2.5s to 6.0s — Dolly-in at 2 km/h from the garden gate. @image1 and @image2 kneel and roll the deep red and gold carpet open across the wet lawn from left to right; @image3 and @image4 walk behind them carrying the microphone, the snare drum and the guitars. The neighbor watches over the hedge on camera left.
+2.5s to 6.0s — Dolly-in at 2 km/h from the garden gate. @Tobi and @Johnny kneel and roll the deep red and gold carpet open across the wet lawn from left to right; @Dougie and @Markus walk behind them carrying the microphone, the snare drum and the guitars. The neighbor watches over the hedge on camera left.
 6.0s HARD CUT
-6.0s to 9.5s — Low angle, camera 40 cm above the lawn, locked off. All four sit cross-legged on the carpet facing the camera, left to right @image1, @image2, @image3, @image4, instruments on their laps. The fringe ripples, the carpet stiffens and rises steadily to one meter above the lawn, water dripping from its edges. @image2 slowly pulls his purple bandana tighter with both hands and looks straight ahead.
+6.0s to 9.5s — Low angle, camera 40 cm above the lawn, locked off. All four sit cross-legged on the carpet facing the camera, left to right @Tobi, @Johnny, @Dougie, @Markus, instruments on their laps. The fringe ripples, the carpet stiffens and rises steadily to one meter above the lawn, water dripping from its edges. @Johnny slowly pulls his purple bandana tighter with both hands and looks straight ahead.
 9.5s HARD CUT
 9.5s to 12.0s — Medium close-up on the neighbor behind the hedge, locked off. His jaw drops slowly, his eyes follow something rising out of frame, the hose dripping onto his slippers. He blinks once.
 12.0s HARD CUT
