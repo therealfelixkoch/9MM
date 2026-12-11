@@ -5,22 +5,22 @@ Im Schnitt nach dem Hook `00b-hook-katermorgen.md` (Galerie → Zurückspulen �
 Tool: Higgsfield Cinema Studio / Seedance 2.5 · Länge 15 s · 4 Shots · 16:9 (für Instagram auf 9:16 umstellen)
 
 Referenzen in dieser Reihenfolge hochladen:
-- @image1 = Sheet Gitarrist
-- @image2 = Sheet Bassist
-- @image3 = Sheet Sänger
-- @image4 = Sheet Drummer
+- @image1 = Sheet Tobi (Gitarre)
+- @image2 = Sheet Johnny (Bass)
+- @image3 = Sheet Dougie (Gesang + Gitarre)
+- @image4 = Sheet Markus (Drums)
 
-Offen: Aussehen von Sänger und Drummer in ACTIVE REFERENCES ergänzen.
+Im Song: 0:12 bis 0:35 (Band setzt ein). Vorher läuft der Hook `00b`.
 
 ```text
 SCENE CONTEXT
 Grey, drizzly morning in Ketsch, a small German town. Four rock musicians unroll a Persian carpet on the wet front lawn of a terraced house, sit down on it with their instruments, and the carpet lifts off into the sky while the elderly neighbor watches over the hedge on camera left holding a garden hose.
 
 ACTIVE REFERENCES
-@image1: guitarist, early 40s, slim, long curly reddish-blond hair, black bandana with white paisley pattern, open black sleeveless leather vest over bare chest, green pendant, carries a silver Flying V guitar. 100% matches the reference.
-@image2: bassist, mid 40s, sturdy build, long blond hair, full beard, purple bandana, silver aviator sunglasses, black sleeveless leather vest with a white skull patch reading "9mm Headshot" on the left chest, purple wristbands, carries a dark bass guitar. 100% matches the reference.
-@image3: singer, holds a microphone with a coiled cable. 100% matches the reference.
-@image4: drummer, carries a snare drum and a pair of sticks. 100% matches the reference.
+@image1: Tobi, guitarist, early 40s, slim, long dark-brown curly hair, black bandana, open black leather vest over bare chest, black leather trousers with rows of buckles down the sides, black sweatbands, carries a silver Flying V guitar. 100% matches the reference.
+@image2: Johnny, bassist, mid 40s, long straight dirty-blond hair, long chin beard, purple bandana, black leather vest with a white skull patch on the left chest over a black shirt, purple wristbands, carries a dark bass guitar. 100% matches the reference.
+@image3: Dougie, singer and guitarist, around 30, heavy-set, shoulder-length wavy brown hair, full beard, black paisley bandana, open black leather vest over a tattooed chest, holds a microphone with a coiled cable. 100% matches the reference.
+@image4: Markus, drummer, late 30s, slim, short dark hair, reddish-brown beard, black bandana, black sleeveless band tank top, full tattoo sleeves on both arms, grey ripped jeans, carries a snare drum and a pair of sticks. 100% matches the reference.
 
 LOCATION MAP
 Foreground: wet lawn with shallow puddles and a weathered garden gnome. Midground: front garden of a beige terraced house with closed white roller shutters; the carpet lies in the center of the lawn. Background camera left: a waist-high privet hedge, the neighbor behind it. Background: a row of identical terraced houses under a flat grey sky. Light falls evenly from the overcast sky above.
@@ -42,7 +42,7 @@ ACTION
 3.0s HARD CUT
 3.0s to 7.0s — Dolly-in at 2 km/h from the garden gate. @image1 and @image2 kneel and roll the deep red and gold carpet open across the wet lawn from left to right; @image3 and @image4 walk behind them carrying the microphone, the snare drum and the guitars. Behind the hedge on camera left the neighbor in a brown bathrobe and slippers watches, the green garden hose dripping in his hand.
 7.0s HARD CUT
-7.0s to 11.0s — Low angle, camera 40 cm above the lawn, locked off. All four sit cross-legged on the carpet facing the camera, instruments on their laps. The carpet fringe ripples, the carpet stiffens and rises steadily to one meter above the lawn, water dripping from its edges onto the grass. @image2 slowly pushes his aviator sunglasses down his nose with one finger and looks straight ahead.
+7.0s to 11.0s — Low angle, camera 40 cm above the lawn, locked off. All four sit cross-legged on the carpet facing the camera, instruments on their laps. The carpet fringe ripples, the carpet stiffens and rises steadily to one meter above the lawn, water dripping from its edges onto the grass. @image2 slowly pulls his purple bandana tighter with both hands and looks straight ahead.
 11.0s HARD CUT
 11.0s to 15.0s — Crane rising from behind the hedge. The carpet climbs past the rooftops at 15 km/h toward the grey cloud ceiling, the four musicians small and upright on it. In the foreground camera left the neighbor raises the hose upward; the water arc rises as high as two humans stacked head to toe and falls back onto his own head.
 
