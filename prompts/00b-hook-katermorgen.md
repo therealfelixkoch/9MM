@@ -5,7 +5,7 @@ Kommt im Schnitt **vor** Clip 01. Auf 0:12, wenn die Band einsetzt: Galerie öff
 
 Referenzen in dieser Reihenfolge hochladen:
 - @image1 = Sheet Dougie (`@char_Dougie`)
-- @image2 = Sheet Tobi mit Henna (`@char_TobiHenna`)
+- @image2 = Sheet Tobi (`@char_Tobi`)
 - @image3 = Sheet Markus im Bauchtanzkostüm (`@char_MarkusBellydance`)
 - @image4 = Sheet Kamel mit Johnnys Sachen (`@char_Guenther`)
 - @image5 = Location `@DesertStage`
@@ -26,7 +26,7 @@ Morning after a wild night in the stone desert near Marrakech. A hungover singer
 
 ACTIVE REFERENCES
 @image1: the singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, tattooed chest under an open leather vest; holds the smartphone, lying on his back in the sand, hungover, sand in his beard. 100% matches the reference.
-@image2: the guitarist, slim, long dark-brown curly hair, black leather trousers with rows of buckles; lies face-down in the sand, open black leather vest, fresh henna drawing with the word "Mama" across his bare chest visible when he rolls over. 100% matches the reference.
+@image2: the guitarist, slim, long dark-brown curly hair, black leather trousers with rows of buckles; lies face-down in the sand, open black leather vest, his silver Flying V guitar beside him. 100% matches the reference.
 @image3: the drummer, slim, short dark hair, reddish-brown beard, tattoo sleeves; asleep sitting upright against a tipped-over amplifier cabinet, wears a turquoise belly-dance costume with gold coins over his black tank top. 100% matches the reference.
 @image4: the camel, sandy coat, red tassel bridle with three brass bells, chipped front tooth, wears a purple bandana tied on top of his head and a purple wristband around each front leg. 100% matches the reference.
 @image5: the desert stage location. 100% matches the reference.
@@ -49,7 +49,7 @@ The phone is held in the singer's hand at arm's length, 40 cm above his face. Ha
 ACTION
 0.0s to 3.5s — Selfie close-up. The singer's eyes open slowly. The camel's wide tongue licks up his cheek from jaw to temple, leaving a wet shine. The singer does not move, only his eyes slide right toward the camel.
 3.5s to 4.5s — The singer flips the phone; the image smears into motion blur and settles on the rear camera view.
-4.5s to 8.0s — Slow pan left to right at eye height of a sitting person: the drummer asleep upright against the tipped amplifier in the belly-dance costume, the gold coins on his hip scarf rising and falling with his breath; then the smoking amplifier wall; then the guitarist face-down in the sand, who slowly rolls onto his back and reveals "Mama" in henna across his chest.
+4.5s to 8.0s — Slow pan left to right at eye height of a sitting person: the drummer asleep upright against the tipped amplifier in the belly-dance costume, the gold coins on his hip scarf rising and falling with his breath; then the smoking amplifier wall; then the guitarist face-down in the sand, who slowly rolls onto his back and pulls the silver Flying V onto his chest, hugging it like a teddy bear, eyes still closed.
 8.0s to 11.5s — The phone tilts up to the camel standing two meters away, chewing slowly. It wears the purple bandana tied on top of its head and the purple wristbands on both front legs; one loose end of the bandana hangs down to its mouth and it chews on it.
 11.5s to 15.0s — The singer's free hand enters the bottom of the frame and counts with raised fingers toward the camel: one, two, three. The hand stays at three. The camera holds on the camel, which keeps chewing and blinks once slowly.
 
@@ -72,5 +72,5 @@ OUTPUT SETTINGS
 9:16 vertical, real time, 30 fps.
 
 POSITIVE LOCKS
-Exactly three band members are in the scene: the singer behind the phone, the drummer and the guitarist; the camel is the fourth figure. The camel wears the purple bandana and the purple wristbands in every moment it is visible. The drummer wears the belly-dance costume throughout. The henna word reads "Mama". Only the singer's hand and face appear from him. Clean picture without on-screen text or phone interface.
+Exactly three band members are in the scene: the singer behind the phone, the drummer and the guitarist; the camel is the fourth figure. The camel wears the purple bandana and the purple wristbands in every moment it is visible. The drummer wears the belly-dance costume throughout. Only the singer's hand and face appear from him. Clean picture without on-screen text or phone interface.
 ```

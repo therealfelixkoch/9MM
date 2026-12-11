@@ -5,7 +5,7 @@ Stil: Hangover (Rätsel am Morgen danach) × Jackass (todernste Stunts, Konfetti
 
 ## Plot
 
-Vier Typen aus Ketsch fliegen auf einem Teppich nach Marrakesch. Am Morgen danach wachen drei von ihnen in der Wüste auf: Markus, der Drummer, trägt ein Bauchtanzkostüm. Tobi, der Gitarrist, hat „Mama“ in Henna auf der Brust. Neben ihnen steht ein Kamel mit Johnnys lila Bandana auf dem Kopf und seinen lila Schweißbändern an den Vorderbeinen. Johnny, der Bassist, ist weg. Mit den Handyvideos rekonstruieren sie Tag 1: Quad-Tour, Hotelzimmer, Straßentrommler, Bar-Konzert, Taxi. Ein uralter Marokkaner mit zwei Zähnen taucht in jedem Video auf. Die Spur führt zum Kamelhändler, und dessen Video zeigt die Wahrheit: Die Band hat das Kamel gekauft und mit Johnny bezahlt. Mitgenommen hat ihn der Alte, der Opa des Händlers. Die drei rüsten aus dem Handgepäck auf und stürmen seine Dachterrasse. Doch Johnny liegt dort glücklich auf Kissen und will gar nicht weg. Der Alte feuert die goldene Kalaschnikow ab: Konfetti. Party im Hotelpool, Heimflug mit Kamel. Im Abspann steht das Kamel im Proberaum in Ketsch und spielt Bass.
+Vier Typen aus Ketsch fliegen auf einem Teppich nach Marrakesch. Am Morgen danach wachen drei von ihnen in der Wüste auf: Markus, der Drummer, trägt ein Bauchtanzkostüm. Tobi, der Gitarrist, kuschelt im Schlaf mit seiner Flying V. Neben ihnen steht ein Kamel mit Johnnys lila Bandana auf dem Kopf und seinen lila Schweißbändern an den Vorderbeinen. Johnny, der Bassist, ist weg. Mit den Handyvideos rekonstruieren sie Tag 1: Quad-Tour, Hotelzimmer, Straßentrommler, Bar-Konzert, Taxi. Ein uralter Marokkaner mit zwei Zähnen taucht in jedem Video auf. Die Spur führt zum Kamelhändler, und dessen Video zeigt die Wahrheit: Die Band hat das Kamel gekauft und mit Johnny bezahlt. Mitgenommen hat ihn der Alte, der Opa des Händlers. Die drei rüsten aus dem Handgepäck auf und stürmen seine Dachterrasse. Doch Johnny liegt dort glücklich auf Kissen und will gar nicht weg. Der Alte feuert die goldene Kalaschnikow ab: Konfetti. Party im Hotelpool, Heimflug mit Kamel. Im Abspann steht das Kamel im Proberaum in Ketsch und spielt Bass.
 
 ## Zwei Zeitebenen, drei Bildsprachen
 
@@ -20,7 +20,7 @@ Schnitt-Regel: Vor jedem Beweisvideo wischt kurz ein Daumen übers Display. Nach
 ## Cast
 
 - **Dougie** (Gesang und Gitarre) – kräftig, schulterlange gewellte braune Haare, Vollbart, schwarzes Paisley-Bandana, Lederweste über tätowierter Brust, Lederhose mit Seitenschnürung. Hält das Handy und führt die Suche an.
-- **Tobi** (Gitarre) – schlank, lange dunkelbraune Locken, schwarzes Bandana, offene Lederweste über nackter Brust, Lederhose mit Schnallenreihen, schwarze Schweißbänder, silberne Flying V. In der Gegenwart mit Henna „Mama“ auf der Brust. Verliert die Flying V an einen Affen.
+- **Tobi** (Gitarre) – schlank, lange dunkelbraune Locken, schwarzes Bandana, offene Lederweste über nackter Brust, Lederhose mit Schnallenreihen, schwarze Schweißbänder, silberne Flying V. Verliert die Flying V an einen Affen.
 - **Markus** (Drums) – schlank, kurze dunkle Haare, rotbrauner Bart, schwarzes Bandana, Tanktop, Tattoo-Ärmel, graue zerrissene Jeans. Mann fürs Grobe mit Raketenwerfer und Minigun. In der Gegenwart im türkisen Bauchtanzkostüm über dem Tanktop.
 - **Johnny** (Bass) – lange glatte dunkelblonde Haare, langer Kinnbart, lila Bandana, Lederweste mit weißem Totenkopf-Aufnäher, lila Schweißbänder. Fehlt in der Gegenwart. Am Ende im bestickten Seidenmantel.
 - **Günther, das Kamel** – Dromedar, rotes Quastenzaumzeug mit Messingglöckchen, abgebrochener Schneidezahn. Trägt ab dem Hook Johnnys lila Bandana und lila Schweißbänder an den Vorderbeinen. Die eigentliche Hauptfigur.
@@ -63,7 +63,7 @@ Aus der Audiodatei gemessen sind die Umbrüche bei 0:12, 0:35, 0:45, 1:19, 1:47,
 
 ### 0:00–0:12 · Intro ruhig – „Der Morgen danach“
 **EXT. WÜSTE, MORGEN – Gegenwart, Handy-Selfie (Clip 00b)**
-Dougie öffnet die Augen. Eine riesige Kamelzunge leckt ihm über die Wange. Er dreht das Handy um: Die Marshall-Wand qualmt, Markus schläft im Bauchtanzkostüm an einer Box, Tobi liegt bäuchlings im Sand und dreht sich um, auf der Brust steht „Mama“. Günther trägt Johnnys lila Bandana und kaut auf einem Zipfel. Dougies Hand zählt: eins, zwei, drei. Bleibt bei drei.
+Dougie öffnet die Augen. Eine riesige Kamelzunge leckt ihm über die Wange. Er dreht das Handy um: Die Marshall-Wand qualmt, Markus schläft im Bauchtanzkostüm an einer Box, Tobi liegt bäuchlings im Sand, dreht sich um und drückt seine Flying V an sich wie einen Teddy. Günther trägt Johnnys lila Bandana und kaut auf einem Zipfel. Dougies Hand zählt: eins, zwei, drei. Bleibt bei drei.
 Sticker: **„Alles KI. Alles gelogen. Außer dem Kater.“**
 
 ### 0:12–0:35 · Band setzt ein – „Tag 1 – Ketsch“
@@ -81,7 +81,7 @@ Teppichflug über der Medina im Sonnenuntergang, alle vier, Lip-Sync. Gegengesch
 
 ### 1:47–2:14 · Strophe 2 – „Hinweis 1: das Teehaus“
 - **Gegenwart:** Der Teehaus-Wirt erkennt Johnny auf dem Zettel und zeigt sein Handy.
-- *„Teppiche und heißer Tee, Gimbri klingen durch die Nacht“* – **Tag 1, echt:** Straßentrommler und Tanzen. **KI:** Markus darf mittrommeln, die Sticks fangen Feuer, die Trommel hebt ab. Eine Tänzerin legt ihm ein Münztuch um die Hüfte. Dann Absinth-Tee, im hohen Strahl eingegossen und grün leuchtend. Der Alte reicht Johnny die Sebsi (verpixelt). Johnny hustet so stark, dass er aufhört zu spielen, und der Alte lacht mit zwei Zähnen. Im Hintergrund malt jemand dem eingeschlafenen Tobi „Mama“ auf die Brust.
+- *„Teppiche und heißer Tee, Gimbri klingen durch die Nacht“* – **Tag 1, echt:** Straßentrommler und Tanzen. **KI:** Markus darf mittrommeln, die Sticks fangen Feuer, die Trommel hebt ab. Eine Tänzerin legt ihm ein Münztuch um die Hüfte. Dann Absinth-Tee, im hohen Strahl eingegossen und grün leuchtend. Der Alte reicht Johnny die Sebsi (verpixelt). Johnny hustet so stark, dass er aufhört zu spielen, und der Alte lacht mit zwei Zähnen.
 - *„Der Muezzin ruft durch die Stadt, doch unser Lärm hält alle wach“* – **Tag 1:** Totale über die Dächer, die Leute stehen im Schlafanzug auf den Dachterrassen, die Arme verschränkt. Schwenk: Auf einem Dach spielt die Band in voller Lautstärke. Der Muezzin kommt nur als Liedzeile vor, nie im Bild.
 - *„Der Ruf von Casablanca führt uns dann doch noch ans Ziel“* – **Gegenwart:** Der Wirt gibt Dougie eine leere grüne Bierflasche, die Johnny dagelassen hat. Dougie reibt dran, ein kleiner Dschinn quillt aus dem Hals, gähnt und zeigt: Richtung Kamelmarkt.
 - *„Und laut knallen die Korken, wenn 9mm spielt“* – **Tag 1:** Markus feuert mit dem Raketenwerfer eine Salve Sektkorken über die Menge, es regnet Sekt.
@@ -124,7 +124,6 @@ Teppichflug über der Medina im Sonnenuntergang, alle vier, Lip-Sync. Gegengesch
 | Johnny | fehlt, ab Refrain 3 im Seidenmantel | normales Outfit | normales Outfit |
 | Lila Bandana + lila Schweißbänder | an Günther | bei Johnny, ab Kamelkauf an Günther | bei Johnny |
 | Markus | Bauchtanzkostüm (türkis, Goldmünzen) über dem Tanktop | normales Outfit, ab Straßentrommler mit Münztuch | normales Outfit |
-| Tobi | Henna „Mama“ auf der Brust | ab Sebsi-Szene Henna | ohne Henna |
 | Flying V | weg ab Affe (Strophe 1), zurück per Esel (Hook) | vorhanden | vorhanden |
 | Günther | immer dabei | erst ab Kamelkauf | Wüstenbühne als Publikum |
 | Der Alte | Dachterrasse (Refrain 3) | in jedem Beweisvideo irgendwo im Hintergrund | – |
@@ -143,7 +142,7 @@ Teppichflug über der Medina im Sonnenuntergang, alle vier, Lip-Sync. Gegengesch
 | 07 | 07-refrain1-teppichflug | Teppichflug Medina, Lip-Sync | Kino | Veo/Seedance | 2×10 s |
 | 08 | 08-strophe2-teehaus-dschinn | Wirt zeigt Handy, Dschinn aus der Flasche | Camcorder | Seedance | 2×6 s |
 | 09 | 09-strophe2-trommler-feuer | Straßentrommler echt → Sticks brennen, Trommel hebt ab | Handy | Seedance (Letzter Frame) | 8 s |
-| 10 | 10-strophe2-sebsi | Absinth-Tee, Sebsi, Husten, Alter lacht, Henna | Handy | Seedance | 10 s |
+| 10 | 10-strophe2-sebsi | Absinth-Tee, Sebsi, Husten, Alter lacht | Handy | Seedance | 10 s |
 | 11 | 11-strophe2-schlafanzug-daecher | Stadt im Schlafanzug | Kino/Handy | Seedance | 8 s |
 | 12 | 12-strophe2-sektkorken | Raketenwerfer feuert Korken | Handy | Seedance | 5 s |
 | 13 | 13-refrain2-kamelhaendler | Kamelkauf durchs Fenster, Bezahlung mit Johnny | Handy, Fensterblick | Seedance | 15 s |

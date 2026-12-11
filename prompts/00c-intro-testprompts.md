@@ -11,7 +11,7 @@ Credits sparen:
 
 **Einstellungen in Cinema Studio 4.0:** Charaktere einmal über @ als Element anlegen (in Higgsfield heißen sie dann `@char_Dougie`, `@char_Tobi`, `@char_Johnny`, `@char_Markus`, `@char_Guenther`), dann im Prompt per @ einfügen. Film-Setup, Kamera, Farbpalette, Beleuchtung auf **Auto** lassen (steht alles im Prompt). Zum Testen: 720p, 15 s, Anzahl 1, Ton aus.
 
-Wenn die Varianten-Sheets (Tobi mit Henna, Markus im Bauchtanzkostüm, Kamel mit Johnnys Sachen) noch fehlen: die normalen Sheets anhängen, der Text beschreibt die Änderungen mit.
+Wenn die Varianten-Sheets (Markus im Bauchtanzkostüm, Kamel mit Johnnys Sachen) noch fehlen: die normalen Sheets anhängen, der Text beschreibt die Änderungen mit.
 
 ---
 
@@ -19,7 +19,7 @@ Wenn die Varianten-Sheets (Tobi mit Henna, Markus im Bauchtanzkostüm, Kamel mit
 
 Referenzen in dieser Reihenfolge:
 - @char_Dougie = Sheet Dougie
-- @char_Tobi = Sheet Tobi (mit Henna)
+- @char_Tobi = Sheet Tobi
 - @char_Markus = Sheet Markus (im Bauchtanzkostüm)
 - @char_Guenther = Sheet Kamel Günther (mit Johnnys Sachen)
 
@@ -30,7 +30,7 @@ Charaktere per @ einbinden, damit Outfits schon im ersten Bild stimmen. Im Video
 ```text
 Cinematic 16:9 film still, anamorphic widescreen, photorealistic. Dawn in a flat stone desert near Marrakech. Extreme wide shot from low height: in the center, a makeshift pallet stage with a wall of twelve stacked black guitar amplifiers, two tipped over, a thin column of grey smoke rising from one. Scattered in the sand: empty beer cans, a toppled drum kit, cables, a half-buried Persian carpet, a dark bass guitar half-buried with its neck pointing up.
 Camera left of the stage: @char_Markus asleep sitting upright against a tipped amplifier, wearing a turquoise belly-dance costume with gold coins over his black tank top.
-Two meters right of the stage: @char_Tobi lying face-down in the sand, open leather vest, leather trousers with rows of buckles.
+Two meters right of the stage: @char_Tobi lying face-down in the sand, open leather vest, leather trousers with rows of buckles, a silver Flying V guitar beside him.
 Foreground right: @char_Dougie lying on his back, arms spread, sand in his beard.
 Far right: @char_Guenther the camel standing still, red tassel bridle, a purple bandana tied on top of its head, purple wristbands on both front legs.
 Each character 100% matches their reference. Low sun rising behind the stage, long shadows toward the camera, dust haze, warm amber light, soft oval bokeh.
@@ -40,11 +40,11 @@ Each character 100% matches their reference. Low sun rising behind the stage, lo
 
 ```text
 SCENE CONTEXT
-Dawn after a wild night in the stone desert near Marrakech. Three hungover rock musicians wake up scattered around a smoking open-air stage. A camel licks the singer awake. He finds the drummer in a belly-dance costume, the guitarist with a henna tattoo, and the camel wearing the purple bandana and purple wristbands of their missing bassist. The bassist's bass guitar lies half-buried in the sand. He is gone.
+Dawn after a wild night in the stone desert near Marrakech. Three hungover rock musicians wake up scattered around a smoking open-air stage. A camel licks the singer awake. He finds the drummer in a belly-dance costume, the guitarist hugging his guitar like a teddy bear, and the camel wearing the purple bandana and purple wristbands of their missing bassist. The bassist's bass guitar lies half-buried in the sand. He is gone.
 
 ACTIVE REFERENCES
 @char_Dougie: the singer, around 30, heavy-set, wavy brown hair, full beard, black paisley bandana, open leather vest over a tattooed chest, sand in his beard. 100% matches the reference.
-@char_Tobi: the guitarist, slim, long dark-brown curly hair, open black leather vest over a bare chest with a fresh dark-brown henna drawing of swirls and the word "Mama", black leather trousers with rows of buckles. 100% matches the reference.
+@char_Tobi: the guitarist, slim, long dark-brown curly hair, open black leather vest over a bare chest, black leather trousers with rows of buckles, a silver Flying V guitar lying beside him. 100% matches the reference.
 @char_Markus: the drummer, slim, short dark hair, reddish-brown beard, tattoo sleeves, wears a turquoise belly-dance costume with rows of small gold coins over his black tank top. 100% matches the reference.
 @char_Guenther: the camel, sandy coat, red tassel bridle with three brass bells, a purple bandana tied on top of its head, a purple wristband around each front leg. 100% matches the reference.
 
@@ -68,7 +68,7 @@ ACTION
 3.0s HARD CUT
 3.0s to 6.0s — Locked-off close-up from above on @char_Dougie lying on his back. The camel's wide wet tongue enters from the right and licks slowly up his cheek from jaw to temple. His eyes open; only his eyes slide right.
 6.0s HARD CUT
-6.0s to 9.0s — Lateral track left to right at 3 km/h at seated eye height: @char_Markus asleep upright against the tipped amplifier, the gold coins on his hip scarf rising and falling with each breath; then @char_Tobi slowly rolls from his stomach onto his back and looks down at "Mama" in henna across his chest without expression.
+6.0s to 9.0s — Lateral track left to right at 3 km/h at seated eye height: @char_Markus asleep upright against the tipped amplifier, the gold coins on his hip scarf rising and falling with each breath; then @char_Tobi slowly rolls from his stomach onto his back, pulls the silver Flying V onto his chest and hugs it like a teddy bear, eyes still closed.
 9.0s HARD CUT
 9.0s to 12.0s — Low angle from the sand, 30 cm high: @char_Dougie sits up slowly, sand falling off his vest, and looks up at @char_Guenther. The camel stands two meters away, chewing on the loose end of the purple bandana on its head; the purple wristbands sit on its front legs. In the foreground the half-buried bass guitar fills the left edge of frame.
 12.0s HARD CUT
@@ -96,7 +96,7 @@ OUTPUT SETTINGS
 16:9 widescreen, real time, 24 fps.
 
 POSITIVE LOCKS
-Exactly three musicians in the scene: singer, guitarist, drummer; each identical to their reference in every shot. The camel wears the purple bandana and purple wristbands in every shot it appears. The drummer wears the belly-dance costume throughout. The henna word reads "Mama". Clean picture without on-screen text.
+Exactly three musicians in the scene: singer, guitarist, drummer; each identical to their reference in every shot. The camel wears the purple bandana and purple wristbands in every shot it appears. The drummer wears the belly-dance costume throughout. Clean picture without on-screen text.
 ```
 
 ---

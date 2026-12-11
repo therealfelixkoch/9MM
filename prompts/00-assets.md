@@ -13,7 +13,6 @@ Wenn deine Ganzkörper-, Medium- und Gesichter-Sheets schon fertig sind: weiterv
 |---|---|---|
 | @char_Dougie | Gesang + Gitarre | überall |
 | @char_Tobi | Gitarre, Standard | Tag 1, Performance |
-| @char_TobiHenna | Tobi mit Henna „Mama“ | Gegenwart |
 | @char_Markus | Drums, Standard | Tag 1, Performance |
 | @char_MarkusBellydance | Markus im Bauchtanzkostüm | Gegenwart |
 | @char_Johnny | Bass, Standard | Tag 1, Performance, Outro |
@@ -48,11 +47,6 @@ Hinweis Markus: Auf dem Sheet trägt er das Shirt einer anderen Band. Fremde Log
 ## B. Varianten (Edit des fertigen Sheets, Nano Banana Pro)
 
 Das fertige Sheet anhängen. Gesicht, Körper, Hintergrund und Layout bleiben gleich, nur das Genannte ändert sich.
-
-**@char_TobiHenna**
-```text
-Edit the attached character sheet. Keep the face, hair, body proportions, outfit, grey background and three-view layout exactly the same. Change only this: across his bare chest, between the open vest panels, a fresh dark-brown henna drawing of ornate swirls and leaves with the word "Mama" in large curly letters in the center. The henna also shows on the back view across the shoulder blades as a matching swirl pattern. Add light sand dust on the leather trousers with the buckles.
-```
 
 **@char_MarkusBellydance**
 ```text
