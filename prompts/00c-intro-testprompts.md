@@ -6,7 +6,8 @@ Zwei Generierungen für das ganze Intro (0:00 bis 0:35), jeweils 15 s mit 5 Shot
 
 Credits sparen:
 - Erst den **Startframe als Bild** (Nano Banana Pro, 16:9). Nur wenn der passt, das Video.
-- Video: **niedrigste Auflösung**, **1 Variante**, 15 s.
+- Video: **1 Variante**, 15 s. Auflösung in drei Stufen: **480p**, bis Schnitte und Handlung sitzen → **einmal 720p** für die Gesichter → **1080p** erst final.
+- Höhere Auflösung erzeugt einen neuen Take, kein Hochrechnen. Einen guten 480p-Take lieber per Upscale in Higgsfield hochziehen.
 - Scheitert ein einzelner Shot, nur diesen Shot im Prompt ändern.
 
 **Einstellungen in Cinema Studio 4.0:** Charaktere einmal über @ als Element anlegen (in Higgsfield heißen sie dann `@char_Dougie`, `@char_Tobi`, `@char_Johnny`, `@char_Markus`, `@char_Guenther`), dann im Prompt per @ einfügen. Film-Setup, Kamera, Farbpalette, Beleuchtung auf **Auto** lassen (steht alles im Prompt). Zum Testen: 720p, 15 s, Anzahl 1, Ton aus.
