@@ -12,3 +12,4 @@ Handlung und Clipliste: `skript/drehbuch.md` (v2 „Wo ist Johnny?“).
 | `01-intro-ketsch-teppichstart.md` | Teppichstart in Ketsch (Cinema Studio, 15 s, 4 Shots) | Entwurf |
 | `01b-teppichflug-montage.md` | Füllmaterial: schnelle Teppichflug-Montage über den Wolken, Ende im Sonnenuntergang über Marrakesch (15 s, 6 Shots) | Test |
 | `02-strophe1-medina-test.md` | Strophe 1: Medina-Suche, Vermisst-Zettel, Affe klaut Flying V (Cinema Studio, 15 s, 5 Shots) | Test |
+| `00d-titel-artwork.md` | Titel-Artwork Prompt (Nano Banana Pro) | Entwurf |
