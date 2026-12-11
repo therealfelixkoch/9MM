@@ -1,6 +1,6 @@
 # Marrakesch – Drehbuch v2: „Wo ist Johnny?“
 
-Format: 9:16 (1080×1920), Kino-Sets optional zusätzlich 16:9 · Länge 4:20 · Tempo ca. 89 BPM (1 Takt ≈ 2,7 s)
+Format: 16:9 für alle KI-Clips (Kino und Camcorder); echte Handyclips hochkant im 16:9-Bild, z. B. als Handy im Bild oder mit unscharfem Hintergrund · Länge 4:20 · Tempo ca. 89 BPM (1 Takt ≈ 2,7 s)
 Stil: Hangover (Rätsel am Morgen danach) × Jackass (todernste Stunts, Konfetti statt Verletzte)
 
 ## Plot
